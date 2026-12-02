@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Me | Christien Placido</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="logo" href="index.html">Christien</a>
+
+      <input type="checkbox" id="nav-toggle">
+      <label class="hamburger" for="nav-toggle" aria-label="Open menu">&#9776;</label>
+
+      <nav aria-label="Main menu">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="hobbies.html">Hobbies</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="favorites.html">Favorites</a></li>
+          <li><a href="dreams.html">Dreams</a></li>
+          <li><a href="playlist.html">Playlist</a></li>
+          <li><a href="quotes.html">Quotes</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <div class="page-title">
+      <h6>Say hi, ask a question, or recommend a song</h6>
+      <h1>Contact Me</h1>
+    </div>
+
+    <section class="contact-layout">
+      <div class="contact-info">
+        <h2>Reach me</h2>
+        <p>
+          School email:<br>
+          <a href="mailto:0326-1517@lspu.edu.ph">0326-1517@lspu.edu.ph</a>
+        </p>
+
+        <h3>Elsewhere</h3>
+        <ul>
+          <li><a href="https://open.spotify.com/user/31hpbnbzo63ch4lku757icbeatne?si=m_KMbOiCRTqGam-Mj_qBdA&utm_source=copy-link&sci=spotify%3Acard-config%3A082a371bJvh0i7xaYEbiJy">Spotify</a></li>
+          <li><a href="https://www.facebook.com/share/1CTCfjkTs6/">Facebook</a></li>
+          <li><a href="https://github.com/Chrisplc-v">GitHub</a></li>
+        </ul>
+      </div>
+
+      <form class="contact-form" action="#" method="post">
+        <h2>Send a message</h2>
+
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" placeholder="Your name">
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com">
+
+        <label for="subject">Subject</label>
+        <select id="subject" name="subject">
+          <option>Just saying hi</option>
+          <option>Music recommendation</option>
+          <option>School project</option>
+          <option>Something else</option>
+        </select>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" placeholder="Write your message here"></textarea>
+
+        <button class="btn" type="submit">Send message</button>
+      </form>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Christien Placido. Laguna State Polytechnic University, BS Computer Science.</p>
+    <p>ITEC 101 Final Project. A Daniel Caesar inspired website built with HTML5 and CSS3.</p>
+  </footer>
+
+</body>
+</html>
